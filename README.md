@@ -1,6 +1,8 @@
-# Aurum Vault
+# Aurum Vault | Local Password Manager
 
 A luxury-style local password manager built with Python, CustomTkinter, and encrypted local storage.
+
+**Stack:** Python · CustomTkinter · Encrypted local storage
 
 ## Features
 
@@ -38,6 +40,12 @@ If you lose both your master password and recovery key, the encrypted vault cann
 ## Install
 
 ```bash
+git clone https://github.com/Mohamedkh1231/Aurum-Vault.git
+cd Aurum-Vault
+```
+
+
+```bash
 python -m venv .venv
 ```
 
@@ -65,20 +73,10 @@ pip install -r requirements.txt
 python aurum_vault.py
 ```
 
-## Upload to GitHub
-
-```bash
-git init
-git add .
-git commit -m "Fix recovery key reset flow"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/aurum-vault.git
-git push -u origin main
-```
-
-Replace `YOUR_USERNAME` with your GitHub username.
-
 ## Security note
+
+This project has not been independently security audited. Do not treat it as a verified production password manager.
+
 
 Do not upload generated runtime files such as vault data, key files, logs, backups, or user data. They are excluded in `.gitignore`.
 
